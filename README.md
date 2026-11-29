@@ -45,7 +45,8 @@ Both functions raise `ValueError` on bad input (for example an unreadable PDF or
 
 - Python
 - Streamlit (user interface)
-- No paid APIs and no external AI services
+- PyMuPDF (PDF text extraction)
+- scikit-learn (TF-IDF similarity)
 
 ## Responsible use
 
@@ -86,7 +87,7 @@ Open http://localhost:8501, upload a text-based PDF CV, paste a job description 
 
 - Skills are detected from a fixed list in `skills.py`, so job descriptions with no listed skills return a "no recognizable skills" message instead of a score.
 - The CV is read as text. Scanned or image-only PDFs may not work because there is no OCR.
-- The score is a simple skill-overlap estimate, not a hiring decision.
+- - The score is 60% skill coverage (skills found in both the CV and the job description, out of all skills found in the job description) plus 40% TF-IDF text similarity. Because CVs and job postings rarely share much wording, the score seldom reaches 100, even when every skill is covered. It is not a hiring decision.
 
 ## Troubleshooting
 
