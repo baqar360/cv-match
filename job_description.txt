@@ -1,0 +1,3 @@
+We are looking for a Junior Machine Learning Engineer to join our data team. You will build and evaluate predictive models using Python, Pandas, NumPy and Scikit-learn. You should be comfortable with data analysis, cleaning messy datasets, and presenting findings clearly. Experience with Git and GitHub for version control is required. Strong communication skills and the ability to work in a team are important.
+
+Frontend Developer wanted to create responsive websites with HTML, CSS, JavaScript and React. You will also use Power BI and Excel to build simple dashboards for the marketing team. Experience with Django is helpful. We value teamwork and clear communication.
