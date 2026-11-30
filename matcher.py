@@ -39,7 +39,7 @@ def analyze_cv(cv_text, job_description):
     text_score = calculate_similarity(cv_text, job_description)
 
     total = len(matched) + len(missing)
-    final = (0.6 * len(matched) / total + 0.4 * text_score) if total else text_score
+    final = (0.8 * len(matched) / total + 0.2 * text_score) if total else text_score
     score = round(final * 100)
 
     return {
