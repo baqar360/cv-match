@@ -52,7 +52,14 @@ Both functions raise `ValueError` on bad input (for example an unreadable PDF or
 
 CV Match is a guide, not a verdict. A "missing skill" is a prompt to reflect on your real experience. Only add a skill to your CV if you genuinely have it. Do not invent or exaggerate skills to raise your score.
 
+
+## Live demo
+
+https://cv-match-app.streamlit.app/
+
 ## Project status
+
+Frontend and backend are connected and tested locally and on Streamlit Community Cloud.
 
 ## Screenshots
 
